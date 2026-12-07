@@ -4,6 +4,8 @@ A 3D-printable hole size test coupon in OpenSCAD. It prints a row of holes
 around a nominal bore size, each with a raised label, so you can test which
 hole fits a pin, shaft or bearing on your printer.
 
+![Default test coupon: an 8 mm bore with seven oversized holes](images/render.png)
+
 The hole diameters snap to whole multiples of your printer's XY microstep, so
 every hole size is one the printer can actually make. Each hole is one step
 (two microsteps across the diameter) bigger than the last.
